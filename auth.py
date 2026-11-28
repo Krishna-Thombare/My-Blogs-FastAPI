@@ -101,7 +101,7 @@ async def get_current_user(
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid or expired token",
-            headers={"WWW-Authenticated": "Bearer"}
+            headers={"WWW-Authenticate": "Bearer"}
         )    
 
     try:
@@ -110,7 +110,7 @@ async def get_current_user(
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid or expired token!",
-            headers={"WWW-Authenticated": "Bearer"}
+            headers={"WWW-Authenticate": "Bearer"}
         )
 
     result = await db.execute(
