@@ -63,3 +63,7 @@ My Blogs is a full-stack blogging application built with FastAPI. Users can regi
 | PUT | `/api/posts/{post_id}` 🔒 | Replace a post |
 | PATCH | `/api/posts/{post_id}` 🔒 | Partially update a post |
 | DELETE | `/api/posts/{post_id}` 🔒 | Delete a post |
+
+---
+
+**Author: Krishna Thombare**
