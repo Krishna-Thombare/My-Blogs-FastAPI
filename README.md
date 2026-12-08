@@ -15,7 +15,7 @@ My Blogs is a full-stack blogging application built with FastAPI. Users can regi
 
 ---
 
-## **Live Demo**
+## **▶️ Live Demo**
 
 - Link: https://myblogs-eap4.onrender.com
 
