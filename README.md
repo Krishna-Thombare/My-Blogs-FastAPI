@@ -5,13 +5,13 @@ My Blogs is a full-stack blogging application built with FastAPI. Users can regi
 
 ## **✨ Features**
 
-- Authentication: User registration and login using JWT access tokens, with Argon2 password hashing.
-- Blog Posts: Create, read, update and delete posts. Only the author can edit or delete a post.
-- Account Management: Update username and email, change password or delete the account.
-- Password Reset: Reset link sent by email in the background, using an expiring token that is stored as a hash.
-- Profile Pictures: Images are cropped to 300×300, converted to JPEG using Pillow and uploaded to AWS S3 (max 5 MB).
-- Pagination: "Load More" on the home page and user posts pages.
-- UI: Bootstrap-based pages with Light, Dark and Auto themes, and custom error pages.
+- **Authentication:** User registration and login using JWT access tokens, with Argon2 password hashing.
+- **Blog Posts:** Create, read, update and delete posts. Only the author can edit or delete a post.
+- **Account Management:** Update username and email, change password or delete the account.
+- **Password Reset:** Reset link sent by email in the background, using an expiring token that is stored as a hash.
+- **Profile Pictures:** Images are cropped to 300×300, converted to JPEG using Pillow and uploaded to AWS S3 (max 5 MB).
+- **Pagination:** "Load More" on the home page and user posts pages.
+- **UI:** Bootstrap-based pages with Light, Dark and Auto themes, and custom error pages.
 
 ---
 
