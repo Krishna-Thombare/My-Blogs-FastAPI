@@ -23,12 +23,12 @@ My Blogs is a full-stack blogging application built with FastAPI. Users can regi
 
 ## **🛠️ Tech Stack**
 
-- Backend: Python, FastAPI, Pydantic
-- Database: PostgreSQL, SQLAlchemy (async), Psycopg, Alembic
-- Frontend: Jinja2, HTML, CSS, JavaScript, Bootstrap
-- Authentication: PyJWT, pwdlib (Argon2)
-- Services: AWS S3 (Boto3), SMTP email (aiosmtplib)
-- Testing: Pytest, HTTPX, Moto (mock AWS)
+- **Backend:** Python, FastAPI, Pydantic
+- **Database:** PostgreSQL, SQLAlchemy (async), Psycopg, Alembic
+- **Frontend:** Jinja2, HTML, CSS, JavaScript, Bootstrap
+- **Authentication:** PyJWT, pwdlib (Argon2)
+- **Services:** AWS S3 (Boto3), SMTP email (aiosmtplib)
+- **Testing:** Pytest, HTTPX, Moto (mock AWS)
 
 ---
 
