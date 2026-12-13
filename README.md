@@ -34,7 +34,7 @@ My Blogs is a full-stack blogging application built with FastAPI. Users can regi
 
 ## 🔗 **API Endpoints**
 
-🔒 = Login required
+Login required 🔒
 
 ### 1. Users – `/api/users`
 
